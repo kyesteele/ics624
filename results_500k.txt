@@ -1,0 +1,12 @@
+500k documents, 500 queries
+Method                    | MRR      | Latency
+--------------------------------------------------
+TF-IDF                    | 0.0032 | 1.4995s
+BM25                      | 0.0182 | 1.4464s
+S-BERT (IP)               | 0.0340 | 0.0425s
+S-BERT (L2)               | 0.0339 | 0.0375s
+ColBERT-style             | 0.0389 | 0.0195s
+KNRM (Rerank BM25)        | 0.0390 | 1.6687s
+Hybrid-Intersection       | 0.0352 | 1.5547s
+Hybrid-Union              | 0.0182 | 1.5362s
+Hybrid-Weighted           | 0.0389 | 1.5295s
